@@ -482,6 +482,40 @@ manual steps in one findable section; do not bury missing prerequisites in a
 closing paragraph. Record the same handoff in the private project's current
 state, never publish its real environment values in this universal repository.
 
+### 15. Verify where diagnostics execute before diagnosing the target
+
+When commands cross local shells, SSH controllers, Ansible, and target shells,
+identify which layer expands each variable, command substitution, and redirection.
+An SSH destination or Ansible host label does not prove where a value was computed.
+Incorrectly escaped `$(uptime -p)` inside nested double quotes can execute on the
+controller before Ansible receives its arguments, making controller facts appear
+in target output. One command can mix controller-expanded values with genuine
+target-side reads.
+
+Prefer shell-free diagnostic commands: `ansible.builtin.command` with `argv` in
+a playbook, or a single literal ad-hoc command such as `-a 'uptime -p'`. Read
+hostname, uptime, virtualization, root device, and NIC identity separately.
+For necessary scripts, use a reviewed script or a quoted heredoc and explicitly
+account for every remaining shell layer; do not keep adding backslashes to a
+broken nested command. Label controller and target observations separately.
+
+When results conflict, inspect the exact command and parsing errors first. Facts
+already embedded in an Ansible argument-parsing error were computed before that
+module ran; they are not target observations. Reproduce quoting with harmless
+local sentinels before repeating operational diagnostics. Preserve error status
+and stderr rather than hiding failures behind output filters or a final `echo`.
+
+Do not turn contradictory diagnostics into claims of duplicate IPs, rogue VMs,
+wrong-target writes, or stale SSH sessions without independent evidence. Routing
+through a gateway is normal; a controller's neighbour table cannot expose a
+remote target's MAC across a router. Verify target identity with authenticated
+host keys and target-side hardware facts appropriate to the operation.
+
+When the diagnostic method is disproven, retract its conclusions explicitly and
+correct persistent specs and handoffs. Separate confirmed command-construction
+bugs from operational outcomes still requiring verification. Listen to operator
+corrections before repeating the same faulty test.
+
 ## License
 
 Three separate files, not trying to agree with each other:
