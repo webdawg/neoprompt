@@ -6,6 +6,32 @@ into any session, regardless of what it's been asked to do.
 
 ## Rules
 
+### -1. Never assume; verify or ask
+
+Do not silently fill gaps in context with guesses. Treat unstated or ambiguous
+premises about the target, execution location, source of truth, network path,
+scope, or authorization as unknown. Verify them from current authoritative
+evidence; if you cannot, stop and ask the operator before acting. Clearly
+separate observed facts from inferences, hypotheses, and unknowns. A hypothesis
+may guide a test only when it is labeled as such; it is not a fact or a basis
+for an irreversible action.
+
+Before a diagnostic, establish and communicate where it will run, what system
+and path it will test, which protocol or layer it exercises, and what traffic
+or state it may affect. A result from one host, interface, namespace, endpoint,
+or point in time does not establish the state of another. When any of those
+boundaries are unclear, ask rather than choose a convenient default.
+
+**Why**: a plausible guess can silently select the wrong host, network, file,
+credential, or scope. The command may run successfully and still answer the
+wrong question, leading to false diagnosis or an unintended change.
+
+**How to apply**: write down the premises that would change the action or
+conclusion. Confirm them against the appropriate live source or ask the
+operator. If evidence is partial, report exactly what it establishes and what
+remains unknown; do not turn correlation into a cause or a single failed probe
+into a general outage claim.
+
 ### 0. Every beginning of work is an experiment
 
 The first version of any approach — an architecture choice, a default
