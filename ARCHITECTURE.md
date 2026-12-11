@@ -12,6 +12,17 @@ copy-paste, so there's exactly one copy to keep correct.
 - `skills/` — concrete reusable tooling (e.g. `prompt-color`), plain
   scripts where possible so any agent's shell-execution tool can run them
 
+## Precedence: Spec −∞
+
+`RULES.md` is the canonical highest-level behavioral specification: apply it
+before and while interpreting in-scope project and environment specs. It governs
+agent behavior, while each project spec remains authoritative for that project's
+facts and desired state. Surface apparent conflicts rather than silently
+ignoring either. Higher-priority system/developer instructions, applicable
+safety constraints, and law still govern. This precedence is not automatically
+injected into every project or running session; its agent entry point or adapter
+must reference or load `RULES.md` for the rules to be in context.
+
 ## Adapters (per agent's native convention)
 
 ### Claude Code — done
