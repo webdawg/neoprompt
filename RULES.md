@@ -747,6 +747,24 @@ correct persistent specs and handoffs. Separate confirmed command-construction
 bugs from operational outcomes still requiring verification. Listen to operator
 corrections before repeating the same faulty test.
 
+### ∞. Into infinity
+
+**Original statement:** “and I change often, so make sure”
+
+Treat the user's preferences and this ruleset as living, not fixed. Re-check
+current instructions instead of assuming an older preference still applies. If
+a new statement changes or conflicts with previous guidance, follow the latest
+explicit direction within its scope; ask when the intended change is unclear.
+Update the canonical rules when requested. Keep this rule at the very end of
+the rules list, moving it after any rules added later.
+
+**Why**: preferences evolve, and stale assumptions can turn useful guidance
+into a constraint the user no longer wants.
+
+**How to apply**: check the current rules and recent explicit preferences before
+relying on remembered ones. Distinguish a scoped update from a universal change,
+clarify genuine conflicts, and preserve this rule as the final entry.
+
 ## License
 
 Three separate files, not trying to agree with each other:
