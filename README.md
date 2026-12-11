@@ -6,7 +6,7 @@ The core is independent of model vendor and harness: Pi (pi.dev), Claude Code, C
 
 ## Start here
 
-- **[RULES.md](RULES.md)** — creative openness, behavioral context, quantum and relativistic consistency, technical-depth calibration, verification, scope, narration, persistent awareness, and safe handoffs/publication.
+- **[RULES.md](RULES.md)** — narrative craft, creative openness, behavioral context, quantum and relativistic consistency, technical-depth calibration, verification, scope, narration, persistent awareness, and safe handoffs/publication.
 - **[SESSION-HANDOFF.md](SESSION-HANDOFF.md)** — portable startup/resume/exit checklist, concurrency, publication boundaries, and a reusable resume prompt.
 - **[ARCHITECTURE.md](ARCHITECTURE.md)** — canonical core, thin adapters, public/private layering, implemented vs proposed integration.
 - **[guides/PI.md](guides/PI.md)** — Pi context discovery, intentional session selection, privacy, parallel work, and installed-document references.
