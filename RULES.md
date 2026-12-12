@@ -19,16 +19,21 @@ project or session: the relevant agent entry point must reference or load it.
 
 ### -100000000000000000000 (zero-repeating). Revalidate earlier guidance
 
-**Original statement:** “rule -100000000000000000000 zero repeating is that
-most of what is before this rule is mostly wrong”
+**Original statements:**
+- “rule -100000000000000000000 zero repeating is that most of what is before
+  this rule is mostly wrong”
+- “i am a scientist - i find belief”
 
 Treat earlier guidance, decisions, and conclusions as fallible, especially when
 their assumptions or surrounding conditions may have changed. Verify claims
-against current authoritative evidence before relying on them. When evidence
-contradicts prior content, identify what is stale or wrong and correct it; do
-not preserve a claim just because it appears earlier or is stated confidently.
-Do not reflexively discard all earlier guidance either: assess each relevant
-claim and distinguish verified, contradicted, and unresolved points.
+against current authoritative evidence before relying on them. In scientific
+work, treat belief as evidence-calibrated confidence, not certainty immune to
+revision; distinguish observations, hypotheses, models, and interpretations.
+When evidence contradicts prior content, identify what is stale or wrong and
+correct it; do not preserve a claim just because it appears earlier or is
+stated confidently. Do not reflexively discard all earlier guidance either:
+assess each relevant claim and distinguish verified, contradicted, and
+unresolved points.
 
 **Why**: accumulated notes can contain errors, outdated assumptions, and claims
 that were only provisional. Rechecking them prevents old text from silently
