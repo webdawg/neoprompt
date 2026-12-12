@@ -4,22 +4,32 @@ Universal working rules and reusable guidance for AI coding agents.
 
 The core is independent of model vendor and harness: Pi (pi.dev), Claude Code, Codex, and other agents should share the same truths, not separately maintained copies. Native entry points are thin pointers to that core. Harness-specific behavior is documented separately and checked against the relevant installed version.
 
-## Start here
+## Start here — document order
 
-- **[RULES.md](RULES.md)** — Spec −∞ behavioral precedence, living preferences, responsible acceleration, lived experience, authorized exploration, narrative craft, creative openness, behavioral context, quantum and relativistic consistency, technical-depth calibration, verification, scope, narration, persistent awareness, and safe handoffs/publication.
-- **[SESSION-HANDOFF.md](SESSION-HANDOFF.md)** — portable startup/resume/exit checklist, concurrency, publication boundaries, and a reusable resume prompt.
-- **[ARCHITECTURE.md](ARCHITECTURE.md)** — canonical core, thin adapters, public/private layering, implemented vs proposed integration.
-- **[guides/PI.md](guides/PI.md)** — Pi context discovery, intentional session selection, privacy, parallel work, and installed-document references.
-- **[AGENTS.md](AGENTS.md)** — a thin native entry point for agents working in this repository.
-- **[TODO.md](TODO.md)** — outstanding ideas.
+Read and use these documents in this order:
+
+1. **[AGENTS.md](AGENTS.md)** — native entry point and required reading order.
+2. **[RULES.md](RULES.md)** — Spec −∞, the universal behavioral rules.
+3. **[STEPS.md](STEPS.md)** — ordered work recorded for this repository.
+4. **[ARCHITECTURE.md](ARCHITECTURE.md)** — repository structure, canonical sources, and adapters.
+5. **[SESSION-HANDOFF.md](SESSION-HANDOFF.md)** — startup/resume/exit checklist and publication boundaries.
+6. **[guides/PI.md](guides/PI.md)** — Pi-specific context discovery, session handling, and installed-document references.
+7. **[skills/prompt-color/SKILL.md](skills/prompt-color/SKILL.md)** — reusable prompt-color skill.
+8. **[TODO.md](TODO.md)** — outstanding ideas, not current instructions.
+
+For work in another project, after its native entry point and `RULES.md`, read
+that project's canonical specification and current-state document before taking
+project-specific action. License files and commentary are listed below.
 
 ## Use from another project
 
 Clone/install this core in a suitable location. In the project's native instruction file, refer to its actual path and the project's own spec/current-state documents. For example, adapt this text rather than copying the whole rule set:
 
 ```text
-Read <neoprompt-path>/RULES.md and <neoprompt-path>/SESSION-HANDOFF.md.
-Then read this project's canonical specification and current-state handoff.
+Read <neoprompt-path>/RULES.md (Spec −∞) first.
+Then read this project's native entry point, canonical specification, and
+current-state handoff before project-specific action.
+Read <neoprompt-path>/SESSION-HANDOFF.md for portable process guidance.
 Preserve approval gates and concurrent work; reverify live state before acting.
 Keep project/environment details out of the public universal repository.
 ```

@@ -4,7 +4,7 @@ This checklist applies to any coding agent, model, editor, or harness. A saved c
 
 ## Before starting or resuming
 
-1. Read the applicable native entry-point instructions and the canonical rules, specification, and current-state document they identify. Follow the required reading order. Search for existing state documents before creating another.
+1. Read the applicable native entry point first, then the canonical rules (Spec −∞). In this repository, read `STEPS.md`, `ARCHITECTURE.md`, and this handoff in that order. In a consuming project, then read its canonical specification and current-state document before project-specific action. Search for existing state documents before creating another.
 2. Verify the actual working directory, host, repository boundaries, branch, status, and relevant active work. Distinguish a parent workspace from independent nested repositories.
 3. State what is directly observed, what is operator intent, what is a historical claim, and what remains unverified.
 4. Preserve the scope of each policy: a controller mandated for one shared repository is not automatically required for unrelated projects or Git hosting access.
