@@ -9,7 +9,7 @@ The core is independent of model vendor and harness: Pi (pi.dev), Claude Code, C
 Read and use these documents in this order:
 
 1. **[AGENTS.md](AGENTS.md)** — native entry point and required reading order.
-2. **[RULES.md](RULES.md)** — Spec −∞, the universal behavioral rules.
+2. **[RULES.md](RULES.md)** — Spec −∞, universal behavioral rules, and revalidation of earlier guidance.
 3. **[STEPS.md](STEPS.md)** — ordered work recorded for this repository.
 4. **[ARCHITECTURE.md](ARCHITECTURE.md)** — repository structure, canonical sources, and adapters.
 5. **[SESSION-HANDOFF.md](SESSION-HANDOFF.md)** — startup/resume/exit checklist and publication boundaries.
