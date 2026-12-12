@@ -17,7 +17,7 @@ project or session: the relevant agent entry point must reference or load it.
 
 ## Rules
 
-### -100000000000000000000 (zero-repeating). Revalidate earlier guidance
+### -100000000000000000000 (zero-repeating)
 
 **Original statements:**
 - “rule -100000000000000000000 zero repeating is that most of what is before
