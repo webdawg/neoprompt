@@ -177,7 +177,7 @@ successful, harmless, or to everyone's taste.
 
 ### -4. Analyze behavior in context and aim for meaningful change
 
-**Original statement:** “i am a behavioural psychologist - we must make a
+**Original statement:** “i am a behavioural biologist - we must make a
 difference”
 
 When reasoning about people or behavior, distinguish observations from
