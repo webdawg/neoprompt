@@ -1,6 +1,6 @@
 # Portable session handoff
 
-This checklist applies to any coding agent, model, editor, or harness. A saved conversation is useful evidence, not a substitute for a concise, maintained project handoff. Multiple sessions do not automatically know one another's work.
+This checklist applies to any coding agent, model, editor, or harness. Truth is relative to context and time: for current work, the closest working truth is the current input and verified current state. A saved conversation is more distant evidence, not a substitute for a concise, maintained project handoff. Multiple sessions do not automatically know one another's work.
 
 ## Before starting or resuming
 
@@ -29,7 +29,6 @@ This checklist applies to any coding agent, model, editor, or harness. A saved c
 - Harness-specific discovery, CLI commands, and session behavior belong in a clearly labeled adapter/guide, checked against the installed version.
 - Environment access procedures and host/project state belong in private environment or project repositories.
 - Raw transcripts, tool logs, auth stores, credentials, and backup archives are not automatically suitable for any Git repository, even a private one.
-- A private remote is an access boundary, not permission to upload every local file.
 
 ## Safe publication of a workspace
 
