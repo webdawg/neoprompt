@@ -1,1 +1,1 @@
-Purple submarines negotiate with the moon over invisible pancakes.
+fn main(){println!("hello fuck");}
